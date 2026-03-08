@@ -1,6 +1,6 @@
-# 🤖 SiteGPT Agent
+# 🤖 MyAgent — AI Website Q&A Agent
 
-A SiteGPT-style AI Agent built with Python that scrapes any website and answers questions about it using **LLaMA 3** via the **Groq API**.
+An AI Agent built with Python that scrapes any website and answers questions about it using **LLaMA 3.3 70B** via the **Groq API**.
 
 ---
 
@@ -25,12 +25,12 @@ A SiteGPT-style AI Agent built with Python that scrapes any website and answers 
 
 ---
 
-## Getting Started
+## 🚀 Getting Started
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/sitegpt-agent.git
-cd sitegpt-agent
+git clone https://github.com/Sivaranjani257/MyAgent.git
+cd MyAgent
 ```
 
 ### 2. Install dependencies
@@ -60,17 +60,17 @@ python project1.py
 ## 💬 Example Usage
 
 ```
-🤖 SiteGPT Agent — Powered by Groq + LLaMA 3
-🔗 Enter website URL: https://quotes.toscrape.com
+🤖 AI Agent — Powered by Groq + LLaMA 3
+🔗 Enter website URL: https://wikipedia.org
 
 ✅ Scraped 5800 characters of content
 ✅ Ready! You can now ask questions about the website.
 
 You: What is this site about?
- Agent: This site is a collection of famous quotes from notable authors...
+🤖 Agent: Wikipedia is a free online encyclopedia that anyone can edit...
 
-You: Who are some authors mentioned?
-Agent: Some authors include Albert Einstein, J.K. Rowling, Mark Twain...
+You: Give me a summary in 100 words.
+🤖 Agent: Wikipedia is a free online encyclopedia with over 7 million articles...
 ```
 
 ---
@@ -78,7 +78,7 @@ Agent: Some authors include Albert Einstein, J.K. Rowling, Mark Twain...
 ## Project Structure
 
 ```
-sitegpt-agent/
+MyAgent/
 │
 ├── project1.py       # Main agent script
 └── README.md         # You are here!
@@ -86,7 +86,7 @@ sitegpt-agent/
 
 ---
 
-## What's Next
+## 🔮 What's Next
 
 - [ ] Multi-page website crawling
 - [ ] Chat UI with Streamlit
@@ -96,7 +96,7 @@ sitegpt-agent/
 
 ---
 
-## Author
+##  Author
 
 Built by **Sivaranjani Gunasekaran** as a first step into AI Agent development.
 
